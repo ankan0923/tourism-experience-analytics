@@ -140,7 +140,7 @@ Then choose *Run All*. The trained models and recommendation tables are saved to
 streamlit run app.py
 ```
 
-The app opens at `http://localhost:8501`.
+The app opens at `https://iftjtngtfjbwr35ugpmqut.streamlit.app/`.
 
 ---
 
