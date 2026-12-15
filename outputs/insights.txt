@@ -1,0 +1,29 @@
+HOTSPOTS: the top 3 attractions - Sacred Monkey Forest Sanctuary (13,198 visits, 4.27 stars), Waterbom Bali (6,429 visits, 4.65 stars), Tegalalang Rice Terrace (5,815 visits, 4.16 stars) - take 48% of all visits.
+
+AREAS: Bali 85%, Yogyakarta 13%, Malang 2% of visits.
+
+FIX FIRST: busy attractions with the weakest ratings - Kuta Beach - Bali (3.42 stars over 2,765 visits), Seminyak Beach (3.80 stars over 2,914 visits). Small improvements here touch the most visitors.
+
+HIDDEN GEMS: highly rated but rarely visited (under 400 visits) - Mount Semeru Volcano (4.70), Bromo Tengger Semeru National Park (4.61), Khayangan Reflexology & Massage (4.57). Good candidates to promote.
+
+SOURCE MARKETS: Australia 26%, United Kingdom 12%, United States 11% of travellers - the best places to target campaigns.
+
+SEASONALITY: busiest months August, September, quietest month February (1.4x gap between busiest and quietest).
+
+COVID: visits fell from 5,913 in 2019 to 529 in 2020 (-91%).
+
+TARGETING: Family travellers over-index at 'Water Parks' (61% of its visits vs 29% overall) - promote family packages there.
+
+TARGETING: Couples travellers over-index at 'Nature & Wildlife Areas' (48% of its visits vs 41% overall) - promote couples packages there.
+
+TARGETING: Friends travellers over-index at 'National Parks' (40% of its visits vs 21% overall) - promote friends packages there.
+
+TARGETING: Solo travellers over-index at 'Flea & Street Markets' (18% of its visits vs 9% overall) - promote solo packages there.
+
+DOMESTIC VS FOREIGN: Indonesian visitors rate 4.27 vs 4.15 for international visitors.
+
+RATING MODEL: best = Random forest, test R2 0.12, RMSE 0.90 (baseline RMSE 0.95). Ratings are mostly 4-5 and depend far more on which attraction it is than on who the visitor is, so use it to flag weak attractions, not to predict one person's score.
+
+VISIT-MODE MODEL: best = Gradient boosting, test accuracy 35% (always guessing the most common class gives 42%), macro-F1 0.27. It separates modes only modestly, so use it as a soft signal for marketing, not a hard label.
+
+RECOMMENDER: best method on held-out visits is 'Hybrid' (MAP@5 0.550 vs random 0.077 and popularity 0.489).

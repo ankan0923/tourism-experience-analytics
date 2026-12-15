@@ -1,0 +1,31 @@
+AttractionId,Attraction,AttractionType,AttractionArea,Visits,AverageRating,PopularityScore
+369,Kuta Beach - Bali,Beaches,Bali,2765,3.4151898734177215,0.3989160536406552
+481,Nusa Dua Beach,Beaches,Bali,2104,4.275665399239544,0.43770408812949535
+640,Sacred Monkey Forest Sanctuary,Nature & Wildlife Areas,Bali,13198,4.267085922109411,0.9413668737687528
+650,Sanur Beach,Beaches,Bali,3044,3.97634691195795,0.4564923566844735
+673,Seminyak Beach,Beaches,Bali,2914,3.800617707618394,0.43652403397573913
+737,Tanah Lot Temple,Religious Sites,Bali,3352,4.19480906921241,0.4879714507983961
+748,Tegalalang Rice Terrace,Points of Interest & Landmarks,Bali,5815,4.157523645743766,0.5969601277558796
+749,Tegenungan Waterfall,Waterfalls,Bali,2190,3.895433789954338,0.41119524267202523
+824,Uluwatu Temple,Religious Sites,Bali,3359,4.219410538850848,0.4902577984043249
+841,Waterbom Bali,Water Parks,Bali,6429,4.646601337688598,0.6639996633114964
+877,Balekambang Beach,Beaches,Malang,36,4.027777777777778,0.3238588338300416
+888,Bromo Tengger Semeru National Park,National Parks,Malang,381,4.611548556430447,0.3862446906971907
+897,Coban Rondo Waterfall,Waterfalls,Malang,55,3.963636363636364,0.31959128793618874
+913,Goa Cina Beach,Beaches,Malang,54,4.092592592592593,0.32986232481913647
+920,Jodipan Colorful Village,Neighborhoods,Malang,44,4.318181818181818,0.3474548485307692
+928,Khayangan Reflexology & Massage,Spas,Malang,28,4.571428571428571,0.36698720585370076
+937,Malang City Square,Points of Interest & Landmarks,Malang,64,3.578125,0.2891595317472344
+947,Mount Semeru Volcano,Volcanos,Malang,83,4.698795180722891,0.37967691344252597
+949,Museum Malang Tempo Doeloe,Speciality Museums,Malang,31,4.032258064516129,0.323989949601357
+975,Sempu Island,Nature & Wildlife Areas,Malang,53,4.2075471698113205,0.33901322956308416
+1133,Jomblang Cave,Caverns & Caves,Yogyakarta,135,4.503703703703704,0.36643358982561897
+1137,Kalibiru National Park,National Parks,Yogyakarta,130,3.8461538461538463,0.31360229405387763
+1166,Malioboro Road,Flea & Street Markets,Yogyakarta,1324,3.869335347432024,0.3697377658154742
+1171,Merapi Volcano,Volcanos,Yogyakarta,2235,4.079194630872483,0.427941874455251
+1220,Ramayana Ballet at Prambanan,Ballets,Yogyakarta,377,4.180371352785146,0.3515686686713645
+1225,Ratu Boko Temple,Ancient Ruins,Yogyakarta,204,3.9362745098039214,0.32417609322862345
+1238,Sewu Temple,Ancient Ruins,Yogyakarta,377,4.1246684350132625,0.3471124352496138
+1278,Ullen Sentalu Museum,History Museums,Yogyakarta,978,4.2566462167689165,0.38499297935393945
+1280,Water Castle (Tamansari),Points of Interest & Landmarks,Yogyakarta,373,3.8150134048257374,0.32215818710040967
+1297,Yogyakarta Palace,Historic Sites,Yogyakarta,798,3.5388471177944862,0.3193859933968882

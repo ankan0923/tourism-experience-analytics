@@ -1,0 +1,12 @@
+- Replaced the '-' placeholder and missing names in the lookup tables with 'Unknown'.
+- Fixed upper-case country names (1 rows), e.g. NIGERIA -> Nigeria.
+- 3 'countries' were actually continent names (users who only gave a continent) -> Unknown.
+- 4 users had no CityId -> set to 0 (Unknown city).
+- Region fixed from country table for 1 users; 19 users still have an unknown region.
+- City table's CountryId disagrees with the user's own country for 6048 users -> using the user's country and labelling cities as 'City (Country)'.
+- Updated_Item has 1698 rows but only 30 are real attractions with visits. The other 1668 have text types like 'Temple' / 'Market', generic 'Main Street' addresses and zero transactions, so I dropped them.
+- All 30 attractions are linked to Cameroon/Chad cities in the City table but are really in Indonesia (Bali, Malang, Yogyakarta). Fixed using the attraction addresses.
+- Checked transactions: duplicates, rating outside 1-5, impossible month/year. Rows removed: 0.
+- Ratings are all whole numbers 1-5 with no outliers; the long tail is on the user side (a few users have up to 59 visits), which I kept because they are real travellers.
+- There is no day in the data, so VisitDate = first day of the visit month (one date format everywhere).
+- Merged transactions + users + attractions + visit modes -> one row per visit, no missing values left.
